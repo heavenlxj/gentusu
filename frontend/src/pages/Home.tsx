@@ -8,8 +8,8 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="Genjutsu AI Video Generator — Motion Transfer, Object Swap & Restyle"
-        description="Genjutsu AI video generator: transfer motion to any character, swap people, outfits or objects, or restyle a clip into anime — motion and camera stay as filmed. A Higgsfield Genjutsu alternative."
+        title="Genjutsu AI Video Generator — Motion Transfer & Restyle"
+        description="Genjutsu AI generator: transfer motion to any character, swap people, outfits or objects, or restyle a clip into anime — motion and camera stay as filmed."
         path="/"
         jsonLd={faqJsonLd(FAQS)}
       />

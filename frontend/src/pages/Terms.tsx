@@ -5,7 +5,7 @@ import { SITE } from "@/config/site";
 export default function Terms() {
   return (
     <article className="mx-auto max-w-3xl px-4 pt-36 pb-24 sm:px-6">
-      <Seo title={`Terms of Service — ${SITE.name}`} description={`The terms that govern your use of ${SITE.name}.`} path="/terms" />
+      <Seo title={`Terms of Service — ${SITE.name}`} description={`The terms that govern your use of ${SITE.name}, including accounts, credits, acceptable use and ownership of your content.`} path="/terms" />
 
       <p className="eyebrow">Legal</p>
       <h1 className="mt-4 font-display text-4xl uppercase leading-[1.05] sm:text-5xl">Terms of Service</h1>

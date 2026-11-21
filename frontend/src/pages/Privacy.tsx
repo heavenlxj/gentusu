@@ -7,7 +7,7 @@ export default function Privacy() {
     <article className="mx-auto max-w-3xl px-4 pt-36 pb-24 sm:px-6">
       <Seo
         title={`Privacy Policy — ${SITE.name}`}
-        description={`How ${SITE.name} collects, uses and protects your information when you edit videos and photos.`}
+        description={`How ${SITE.name} collects, uses and protects your data when you create videos and photos, and the rights you have over it.`}
         path="/privacy"
       />
 

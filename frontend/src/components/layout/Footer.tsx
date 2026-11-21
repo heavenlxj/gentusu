@@ -28,7 +28,7 @@ export function Footer() {
             {TOPICS.map((t) => (
               <li key={t.slug}><Link to={`/${t.slug}`} className="text-white/60 hover:text-white">{t.nav}</Link></li>
             ))}
-            <li><a href={SITE.sisterUrl} target="_blank" rel="noopener" className="text-white/60 hover:text-white">Hotel Lobby AI ↗</a></li>
+            <li><a href={SITE.sisterUrl} target="_blank" rel="nofollow noopener" className="text-white/60 hover:text-white">Hotel Lobby AI ↗</a></li>
           </ul>
         </div>
         <div>

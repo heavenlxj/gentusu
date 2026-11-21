@@ -26,9 +26,9 @@ export const TOPICS: Topic[] = [
   {
     slug: "what-is-genjutsu-ai",
     nav: "What is Genjutsu AI?",
-    title: "What Is Genjutsu AI? The Viral Video Illusion Trend Explained (2026)",
+    title: "What Is Genjutsu AI? The Viral Video Illusion Trend (2026)",
     description:
-      "Genjutsu AI explained: the Naruto-inspired video-to-video trend popularized by Higgsfield Genjutsu. How motion transfer and object swap work, and how to make your own genjutsu video.",
+      "Genjutsu AI explained: the Naruto-inspired video-to-video trend. How motion transfer and object swap work, and how to make your own genjutsu video.",
     eyebrow: "Explainer",
     h1: "What is Genjutsu AI?",
     intro:
@@ -79,9 +79,9 @@ export const TOPICS: Topic[] = [
   {
     slug: "higgsfield-genjutsu-alternative",
     nav: "Higgsfield Genjutsu alternative",
-    title: "Higgsfield Genjutsu Alternative — Motion Transfer, Object Swap & 5 More Modes",
+    title: "Higgsfield Genjutsu Alternative — 7 AI Video Modes",
     description:
-      "Looking for a Higgsfield Genjutsu alternative? Compare features, clip length, references and pricing — Genjutsu AI adds character, outfit, background, restyle and face swap modes with one per-second rate.",
+      "Compare the Higgsfield Genjutsu alternative: motion transfer, character, outfit, object, background and face swap, plus restyle — with pricing.",
     eyebrow: "Comparison",
     h1: "The Higgsfield Genjutsu alternative",
     intro:

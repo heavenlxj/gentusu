@@ -41,24 +41,24 @@
       })();
     </script>
     <!-- End Inspectlet Tracking Code -->
-    <title>Genjutsu AI Video Generator — Motion Transfer, Object Swap & Restyle</title>
+    <title>Genjutsu AI Video Generator — Motion Transfer & Restyle</title>
     <meta
       name="description"
       data-rh="true"
-      content="Genjutsu AI video generator: transfer motion to any character, swap people, outfits or objects, or restyle a clip into anime — motion and camera stay as filmed. A Higgsfield Genjutsu alternative."
+      content="Genjutsu AI generator: transfer motion to any character, swap people, outfits or objects, or restyle a clip into anime — motion and camera stay as filmed."
     />
     <meta name="robots" data-rh="true" content="index, follow, max-image-preview:large, max-video-preview:-1" />
     <link rel="canonical" data-rh="true" href="https://www.genjutsusi.app/" />
     <meta property="og:type" data-rh="true" content="website" />
     <meta property="og:site_name" data-rh="true" content="Genjutsu AI" />
     <meta property="og:url" data-rh="true" content="https://www.genjutsusi.app/" />
-    <meta property="og:title" data-rh="true" content="Genjutsu AI Video Generator — Motion Transfer, Object Swap & Restyle" />
+    <meta property="og:title" data-rh="true" content="Genjutsu AI Video Generator — Motion Transfer & Restyle" />
     <meta property="og:description" data-rh="true" content="Motion transfer, character swap, object swap & restyle — the movement and camera stay as filmed." />
     <meta property="og:image" data-rh="true" content="https://storage.genjutsusi.app/brand/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" data-rh="true" content="summary_large_image" />
-    <meta name="twitter:title" data-rh="true" content="Genjutsu AI Video Generator — Motion Transfer, Object Swap & Restyle" />
+    <meta name="twitter:title" data-rh="true" content="Genjutsu AI Video Generator — Motion Transfer & Restyle" />
     <meta name="twitter:description" data-rh="true" content="Motion transfer, character swap, object swap & restyle — the movement and camera stay as filmed." />
     <meta name="twitter:image" data-rh="true" content="https://storage.genjutsusi.app/brand/og-image.png" />
     <script type="application/ld+json">
@@ -139,7 +139,34 @@
     </noscript>
   </head>
   <body>
-    <div id="root"></div>
+    <!-- Crawler fallback: AI crawlers do not execute JS. prerender.mjs swaps this block per route; createRoot clears it on mount. -->
+    <div id="root">
+      <!--prerender-skeleton-->
+      <div id="prerender-skeleton">
+      <main>
+        <h1>Genjutsu AI Video Generator</h1>
+        <p>Genjutsu AI is a video-to-video studio: it keeps a clip's original motion, camera path and timing while changing the character, outfit, an object, the location, the face or the whole art style. Seven modes cover motion transfer, character swap, outfit swap, object swap, background swap, restyle and face swap. Built on Alibaba's Wan video models.</p>
+        <p>Source clips can be 2–15 seconds and output at 480p, 720p or 1080p. New accounts get one free 10-second 480p clip; plans start at $24.99/month. Genjutsu AI is an independent tool and is not affiliated with Higgsfield.</p>
+        <nav aria-label="Genjutsu AI pages">
+          <ul>
+            <li><a href="/motion-transfer">Motion transfer</a> — put a character photo into any dance, fight or trend clip</li>
+            <li><a href="/character-swap">Character swap</a> — replace the performer from one photo</li>
+            <li><a href="/outfit-swap">Outfit swap</a> — change clothes in a video</li>
+            <li><a href="/object-swap">Object swap</a> — replace products and props</li>
+            <li><a href="/background-swap">Background swap</a> — move a clip to a new location</li>
+            <li><a href="/restyle">Restyle</a> — video to anime, claymation, cyberpunk or live-action</li>
+            <li><a href="/face-swap">Face swap</a> — swap faces in any clip</li>
+            <li><a href="/what-is-genjutsu-ai">What is Genjutsu AI?</a></li>
+            <li><a href="/higgsfield-genjutsu-alternative">Higgsfield Genjutsu alternative</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms of Service</a></li>
+          </ul>
+        </nav>
+      </main>
+      </div>
+      <!--/prerender-skeleton-->
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
